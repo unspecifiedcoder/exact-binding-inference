@@ -39,7 +39,12 @@ the dormant-companion invariant. Normalization rescales global phases AND every
 owner's pair/companion vector, so it preserves alignment and exact gradients.
 
 For T tokens,V names and move-to-front distancesrho_t, the proposed unit-cost
-bound is O((T+sumrho_t)*m^3*log(1+V)). It has no better worst-case polynomial
+UPDATE arithmetic bound is O((T+sumrho_t)*m^3*log(1+V)). Constructor setup adds
+O(V*m); Q pair queries add O(Q*m^3*log(1+V)) for the current pushdown API.
+The uniform distinct-pair prior has separate quadratic setup. Identifier hashing
+is expected constant-time; representation/bit costs are separate. Reclamation
+is amortized. See docs/evaluator-derivation.md for the argument and assumptions.
+It has no better worst-case polynomial
 exponent than a stable explicit-pair lazy tree whenrho=Theta(V). Worst-case
 live forward state is O(V^2*m^2)scalar/operator slots assuming reclamation.
 This excludes the input buffer, exact-arithmetic bit lengths and an AD tape;
@@ -120,7 +125,11 @@ https://arxiv.org/html/2606.07795 and https://arxiv.org/html/2607.23881 . DABA
 already handles noninvertible/noncommutative FIFO aggregation:
 https://arxiv.org/html/2009.13768 . None of these ingredients alone is new.
 A bounded search did not establish a same-operation mapping for the combined
-recency-owner/companion/clone evaluator; this is not a priority proof.
+recency-owner/companion/clone evaluator; this is not a priority proof. The
+completed follow-up audit classifies it as a specialized construction from
+standard techniques, with no established new research contribution. The
+explicit ring-delta mapping and remaining cost question are in
+docs/fivm-mapping.md; this is not an expressibility separation from F-IVM.
 
 The parent bundle's tested OuMv encoding adapts known dynamic-query hardness
 to this stream evaluator. It is a conditional worst-case boundary, not a new

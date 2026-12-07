@@ -94,6 +94,10 @@ class InferenceTests(unittest.TestCase):
         for k, factor in [("g0", .1), ("g1", .3), ("g2", .7)]:
             e[k] = factor * op.eye(2)
         model.step("early", e)
+        # Prior construction supplies a virtual initial order. The oldest
+        # name's first physical read must migrate both more-recent partners.
+        self.assertEqual(model.sum_rho, 2)
+        self.assertEqual(model.pair_moves, 4)
         for a in names:
             for b in names:
                 expected = 0 if a == b else (.3 if a == "early" else .7 if b == "early" else .1) / 6

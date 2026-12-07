@@ -4,7 +4,7 @@ A CPU research prototype for summing latent paths in a restricted two-register w
 
 The implementation groups pairs by their most recently read endpoint. Persistent trees hold each pair together with a dormant endpoint's one-register state; an outer lazy tree updates inactive owners. This exploits access locality while avoiding subtraction and matrix inverses. The model supports bind-once registers and phase-dependent **joint** reset. Independent register overwrite is unsupported.
 
-**Status:** implemented and tested; algorithmic novelty remains unverified. The automaton model, lazy operators, persistence and recency accounting are established techniques. The candidate contribution is their combination for this particular recurrence. See [the design](DESIGN.txt) and [the prior-work audit](docs/prior-work.md).
+**Status:** implemented and tested; a new research contribution has not been established. The follow-up audit classifies this as a specialized construction from established techniques. No identical published evaluator was identified in the bounded comparison; that is insufficient evidence of novelty. See [the design](DESIGN.txt), [the prior-work audit](docs/prior-work.md), [the derivation](docs/evaluator-derivation.md) and [the explicit delta mapping](docs/fivm-mapping.md).
 
 ## Run locally
 

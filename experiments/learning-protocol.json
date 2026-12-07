@@ -1,0 +1,23 @@
+{
+  "author": "Ravi",
+  "date": "2026-12-07",
+  "question": "Does exact latent two-entity inference learn a synthetic role-dependent observation process, and what is the learning/runtime cost relative to stratified fixed-prior Rao-Blackwellization and an autoregressive GRU?",
+  "development_seed": 23201,
+  "training_seeds": [23213, 23221, 23239],
+  "methods": ["owner_exact", "dense_exact", "rb_stratified_4", "rb_stratified_16", "gru32"],
+  "active_training_seconds_per_method_seed": 30.0,
+  "checkpoint_seconds": [0, 0.25, 0.5, 1, 2, 5, 10, 15, 30],
+  "development_adjustment_before_training": "The development timing probe showed fast baselines can perform many updates within5seconds. Add early checkpoints for every method so development selection can retain a GRU before overfitting. No held-out scores were read.",
+  "batch_size": 8,
+  "latent_learning_rate": 0.03,
+  "gru_learning_rate": 0.003,
+  "gru_hidden": 32,
+  "cpu_threads": 1,
+  "dtype": "float64",
+  "selection": "Minimum development NLL. Evaluate every latent checkpoint using dense exact inference, independent of training estimator. No held-out data read until every training job completes.",
+  "budget_basis": "Accumulated time for setup and complete optimizer updates, including sample selection, feature/tensor preparation, forward, backward and optimizer. Validation, checkpoint serialization and report I/O excluded. May exceed budget by one completed update; actual time and steps recorded.",
+  "sampling": "Fixed uniform first-register prior, systematic stratification; second register/control exact. No resampling; no missing resampling-gradient terms. Log of unbiased likelihood estimate is biased; sampled log-loss gradient is not claimed unbiased for exact NLL. This differs from the earlier online adapted RB filter.",
+  "primary_metric": "Held-out exact predictive NLL in nats per observation for fitted latent models; native autoregressive NLL for GRU. Same/longer/wider regimes reported separately.",
+  "controls": ["Known teacher likelihood", "Train-fitted observation-only bigram", "Identifier-renaming invariance", "Query-ID-shuffle sensitivity", "N16 equals exact at train V8", "Fixed-draw finite-difference gradient check", "Owner vs dense full-gradient agreement", "Matched-update dense/RB16 comparison", "GRU current/future observation leakage test"],
+  "limits": ["Synthetic task within specified model class; not real users/expert labels", "Learning transition/emission parameters, not binding policies or general reasoning", "GRU has more parameters; clock is matched, not parameter count", "One predetermined configuration per architecture, no exhaustive hyperparameter optimization", "The initial prior is supplied; setup cost counted", "Python owner runtime is not the previous C++ timing result", "No claimed product demand or top-company interest"]
+}

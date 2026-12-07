@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+results/
+data/
+!reports/**/data/
+!reports/**/data/manifest.json
+*.pt
+*.npz
+.env
+build/
+dist/

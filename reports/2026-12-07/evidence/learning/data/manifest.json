@@ -1,0 +1,116 @@
+{
+  "splits": {
+    "train": {
+      "seed": 23101,
+      "worlds": 96,
+      "names": 8,
+      "length": 32,
+      "sha256": "f8ca17c89fc0b2086b3c3d8d67a9a0eba2086817b405e623e5782389bcf070db",
+      "bytes": 21555
+    },
+    "development": {
+      "seed": 23103,
+      "worlds": 24,
+      "names": 8,
+      "length": 32,
+      "sha256": "e82fea25fdac8fff549e99a078a909c059516d7bdd8a197d6850f0e015bec14e",
+      "bytes": 5525
+    },
+    "held_same": {
+      "seed": 23113,
+      "worlds": 64,
+      "names": 8,
+      "length": 32,
+      "sha256": "ca786e472193599c2056f088ce8d2ead79df4c4c37b63545a746208529f9b08a",
+      "bytes": 14642
+    },
+    "held_long": {
+      "seed": 23121,
+      "worlds": 64,
+      "names": 8,
+      "length": 96,
+      "sha256": "4e67b84e33b88c71be579a765d19466c7730808f1f0cd2571a256ff3c7098d78",
+      "bytes": 31012
+    },
+    "held_wide": {
+      "seed": 23139,
+      "worlds": 64,
+      "names": 24,
+      "length": 96,
+      "sha256": "cc351d16ffc16b7b92796a65672a874935bfbaa012bf7db6cc80b7289a6a8e02",
+      "bytes": 40496
+    }
+  },
+  "teacher_tables": [
+    [
+      [
+        [
+          0.882,
+          0.018000000000000016
+        ],
+        [
+          0.0019999999999999996,
+          0.09799999999999998
+        ]
+      ],
+      [
+        [
+          0.098,
+          0.0020000000000000018
+        ],
+        [
+          0.018000000000000002,
+          0.882
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0.04500000000000004,
+          0.04500000000000004
+        ],
+        [
+          0.09499999999999997,
+          0.09499999999999997
+        ]
+      ],
+      [
+        [
+          0.0050000000000000044,
+          0.0050000000000000044
+        ],
+        [
+          0.855,
+          0.855
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0.855,
+          0.855
+        ],
+        [
+          0.004999999999999999,
+          0.004999999999999999
+        ]
+      ],
+      [
+        [
+          0.095,
+          0.095
+        ],
+        [
+          0.045000000000000005,
+          0.045000000000000005
+        ]
+      ]
+    ]
+  ],
+  "labels": "Synthetic Bernoulli/control draws from a specified latent-role model; not expert-reviewed or real user data.",
+  "information_boundary": "Student input files contain candidate names, query IDs and observations only. Latent assignments/controls are in a separate truth file unused by training.",
+  "unseen_names": "Raw identifiers are disjoint across every episode and split; all16 bit positions are randomly represented during training.",
+  "model_class": "Ordered distinct pair fixed per episode, two hidden controls, role-conditional joint transition/emission probabilities; no binding-policy learning or individual overwrite."
+}

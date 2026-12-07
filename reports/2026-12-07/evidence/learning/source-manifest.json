@@ -1,0 +1,33 @@
+{
+  "registration_unix_time": 1796636977.6251118,
+  "files": [
+    {
+      "name": "__init__.py",
+      "sha256": "4425153e447e3e39432b4682fc5f00638ec52c8f8c6884c8767f8bf2fba2652e"
+    },
+    {
+      "name": "algebra.py",
+      "sha256": "9fbd86df4efacb67fbc571b37dca9d21a3436f5dfdde18ed78c912fe2d400c2d"
+    },
+    {
+      "name": "data.py",
+      "sha256": "96abb06d75dc6c735b91d0a4ff407409c135807e5e7c9ac48e31437a31808bbd"
+    },
+    {
+      "name": "engine.py",
+      "sha256": "0e3b42266e1edbcfb0773994acfafe3dce2a14fa69342c0938ac3db13f3c36dc"
+    },
+    {
+      "name": "experiment.py",
+      "sha256": "8715aec677ab82644798a90887771ad686cc3b6af2a8458ae0ba10459eca897a"
+    },
+    {
+      "name": "learning.py",
+      "sha256": "4798cfb223afbd7dd6ae7e07f5f88bf1deb5089c6fab35bc6f26e3d871dc5f4d"
+    },
+    {
+      "name": "trees.py",
+      "sha256": "8a3977d4018f650cd416bc38524878d6163229e8b08eec9ac5caad9dbaee127e"
+    }
+  ]
+}

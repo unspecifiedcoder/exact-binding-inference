@@ -1,0 +1,217 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 6952,
+    "sha256": "ed5e84e8ed48758f5449abef56674091c275c735b9c89e7ab31ecc7f4d64fc34"
+  },
+  {
+    "path": "actual-predictions.json",
+    "bytes": 121416,
+    "sha256": "a30b0d4f5517c5c3535901e066a41dcad31d4ea3fd9627a1f5a24e53cfb54743"
+  },
+  {
+    "path": "compiler-environment.json",
+    "bytes": 782,
+    "sha256": "75934400c323fe50e691e54d0004fbd37e9b161fc2bbabbe7fe25c0646717a22"
+  },
+  {
+    "path": "development.json",
+    "bytes": 2173,
+    "sha256": "2fb5e1ff354621f25d8d11eb1c52157ac12e270aacd9eeecd892ea036328e68a"
+  },
+  {
+    "path": "evidence/compiled/protocol.json",
+    "bytes": 1143,
+    "sha256": "e331db868dbec24cf7f3ddbe37aed9a428fbd18ca5342646b39c5d6e53394ead"
+  },
+  {
+    "path": "evidence/compiled/results.json",
+    "bytes": 83856,
+    "sha256": "21c934308951d6fd6e60258c9f1258fa38f5891470e289e1f54ca7376374474f"
+  },
+  {
+    "path": "evidence/learning/data/manifest.json",
+    "bytes": 2743,
+    "sha256": "0ca8e053b9ec7aa32ce306cedebe7a9126967b74a94d59865fdbf438f22d2ebc"
+  },
+  {
+    "path": "evidence/learning/diagnostics.json",
+    "bytes": 44837,
+    "sha256": "8ab2743e56bef06ff2ed67587c90746a807a39ca82b61d8ab1c40b19e7d5bddb"
+  },
+  {
+    "path": "evidence/learning/environment.json",
+    "bytes": 249,
+    "sha256": "4d960334fbc88836f4a08a5f5a7baee968bec440955f1ebd1f709086fc20063d"
+  },
+  {
+    "path": "evidence/learning/evaluation.json",
+    "bytes": 110683,
+    "sha256": "f5228abd96cea7a166bf784eaceb99ab01e70084aa904b52aadbbcf3fd89af31"
+  },
+  {
+    "path": "evidence/learning/held-evaluation-start.json",
+    "bytes": 97,
+    "sha256": "6b3661a0734abec57fa59e8f40e0950ba91748f751077d450d5e658db475588d"
+  },
+  {
+    "path": "evidence/learning/neural-controls-evaluation.json",
+    "bytes": 54250,
+    "sha256": "4662e9b3283a965ccc4800ea1a34ae5d29c9ab40e0f2c02c6fdb59603f30f812"
+  },
+  {
+    "path": "evidence/learning/neural-controls-registration.json",
+    "bytes": 78,
+    "sha256": "c72e9a71bc457ff3699b6886304f92d390fc990f54a98eebc2d7accb2e69c9ed"
+  },
+  {
+    "path": "evidence/learning/neural-controls-training.json",
+    "bytes": 9732,
+    "sha256": "2298ac9b21f7cdd6ab2fda5dffac18c710218f1a9060acc2c3b1d0bf5a1846e2"
+  },
+  {
+    "path": "evidence/learning/optimizer-control.json",
+    "bytes": 15450,
+    "sha256": "7db3a5128a0ea7a369406ff199175dffef4dce96e4a4063f62d73eb2435f52eb"
+  },
+  {
+    "path": "evidence/learning/posthoc-diagnostics.json",
+    "bytes": 30759,
+    "sha256": "042a42598b380936615e712bd63d42062260f4d5dd1a263ba8c5d6c1301d0f30"
+  },
+  {
+    "path": "evidence/learning/registered-neural-control-protocol.json",
+    "bytes": 1179,
+    "sha256": "d201216deb1dad8716893e54fdd322235ef0bae475ebae093e945e81f4fb68b4"
+  },
+  {
+    "path": "evidence/learning/registered-protocol.json",
+    "bytes": 3005,
+    "sha256": "6d464ffe82da392a8dfa772797496bf9bdf6cb653e2b2c300e938dc2acdc2a96"
+  },
+  {
+    "path": "evidence/learning/replay-23213-rb_stratified_16.json",
+    "bytes": 116,
+    "sha256": "d7338f0bedfecd30e7db9e528c5039f15d078b277ddfe5445d881dca3b6d460b"
+  },
+  {
+    "path": "evidence/learning/source-manifest.json",
+    "bytes": 935,
+    "sha256": "a3bfe80035dbf58c959178f03e8646944b54f45e1255d739872a8c89e4a1a5d3"
+  },
+  {
+    "path": "evidence/learning/training/23213-dense_exact.json",
+    "bytes": 1596,
+    "sha256": "ecb8c69118ae1ba697b27f0df0638ea6bc5bd4c3afadf502a61a620a361854ca"
+  },
+  {
+    "path": "evidence/learning/training/23213-gru32.json",
+    "bytes": 1581,
+    "sha256": "336f95a0a794415051a02f437f9ea0e2578582ad0fc4129a0fb46ac8c79986c3"
+  },
+  {
+    "path": "evidence/learning/training/23213-owner_exact.json",
+    "bytes": 1570,
+    "sha256": "b88467593b80bcf6d1ebe7990c224210b7f8817cfdf78730868576d7f5516d96"
+  },
+  {
+    "path": "evidence/learning/training/23213-rb_stratified_16.json",
+    "bytes": 1608,
+    "sha256": "0d7a14b89d90c915d5cabcfdf918bffb9bfd7f8ffcab18114248d9a7980d391a"
+  },
+  {
+    "path": "evidence/learning/training/23213-rb_stratified_4.json",
+    "bytes": 1360,
+    "sha256": "c49e2ebb59a38ec3bd7051abdb2740e25272de0e3f4f1612cb772a44280e0c0b"
+  },
+  {
+    "path": "evidence/learning/training/23221-dense_exact.json",
+    "bytes": 1594,
+    "sha256": "2397a870fa18347dcff5784f155fc41e8e7d0603b3b3574bbf4ce9545e99506e"
+  },
+  {
+    "path": "evidence/learning/training/23221-gru32.json",
+    "bytes": 1582,
+    "sha256": "1662918015568d66f8be04d60f86471bd7f741a680b1cf4fa48a41075ad5fd9d"
+  },
+  {
+    "path": "evidence/learning/training/23221-owner_exact.json",
+    "bytes": 1574,
+    "sha256": "27883b08194c326cfbe86947463abeebf95f287fde92ae251ca0d3412e19a0f2"
+  },
+  {
+    "path": "evidence/learning/training/23221-rb_stratified_16.json",
+    "bytes": 1603,
+    "sha256": "81ddc33f479bc62ed21d1fd92a29c565f44b7dcad1ea02b370ac755eac6d72e3"
+  },
+  {
+    "path": "evidence/learning/training/23221-rb_stratified_4.json",
+    "bytes": 1603,
+    "sha256": "82cc22ca910ad2a44298d0d9462f596a3003e3634d4770bc0d66ef738c8fea03"
+  },
+  {
+    "path": "evidence/learning/training/23239-dense_exact.json",
+    "bytes": 1594,
+    "sha256": "1339fa6194c084fc2d06509b721aa7d09c7cfa7ed1814139723da4b31be6f57e"
+  },
+  {
+    "path": "evidence/learning/training/23239-gru32.json",
+    "bytes": 1577,
+    "sha256": "17b392fa4d39a6642be80f00ae7b4939fde48fcc193f5d1135f8932315146ec0"
+  },
+  {
+    "path": "evidence/learning/training/23239-owner_exact.json",
+    "bytes": 1580,
+    "sha256": "b816a4bc12221779062e7d65c5345690d926bebaf41c13f0b1745fd084837683"
+  },
+  {
+    "path": "evidence/learning/training/23239-rb_stratified_16.json",
+    "bytes": 1608,
+    "sha256": "0885c0d04a0bd0dea7c06f631fdc9dd27afb06c0a494c12272ebb9c59bab2e98"
+  },
+  {
+    "path": "evidence/learning/training/23239-rb_stratified_4.json",
+    "bytes": 1605,
+    "sha256": "6e30be555cbf8d718c1ef18eb1b05965801642959382a6dd0f5e23089df8e0ac"
+  },
+  {
+    "path": "evidence/learning/training-summary.json",
+    "bytes": 25523,
+    "sha256": "61430ea153301964f2c6ae1819b6eab07fdbfbda75a2dc92bd8d06be929cea23"
+  },
+  {
+    "path": "evidence/memory-curve/protocol.json",
+    "bytes": 641,
+    "sha256": "357f000e8900934bb6f874da67ae1abb553aaeecb31d6ee93c93e5c788b2f58a"
+  },
+  {
+    "path": "evidence/memory-curve/results.json",
+    "bytes": 5459,
+    "sha256": "ae91a260e42e21473fcf5088562fbf9d03c091b707df82a280d3849ba0c42b3c"
+  },
+  {
+    "path": "fixture-provenance.json",
+    "bytes": 6238,
+    "sha256": "b88ee9d700de3ca50ee80afb2898ca97b01d1d18a5eefdcb9f245a16b5d567ea"
+  },
+  {
+    "path": "learning-results.csv",
+    "bytes": 2109,
+    "sha256": "858fd6074ea5526ffe3cb724c5551d156b8450e557e0d0173bbfb7da4ad0d5b5"
+  },
+  {
+    "path": "publication-checks.json",
+    "bytes": 14975,
+    "sha256": "ad13e8bece13d7dd97512f84968201c7ccfd2ac7060a6f7ee20d444c290b72e9"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 54576,
+    "sha256": "609dc0a1ccb908340aac36bb1ee09e2200df9697f28221d5a5feb49b5df3a9d6"
+  },
+  {
+    "path": "verification.json",
+    "bytes": 815,
+    "sha256": "5b52470a5e0a73b4e60f052b64a4be4f02591591635c72016ea2513cf5992026"
+  }
+]

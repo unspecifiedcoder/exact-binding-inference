@@ -1,0 +1,134 @@
+Exact binding inference: design, interpretation and attribution
+Ravi | 7 December 2026
+
+Semantics
+A configuration is(q,r1,r2); q has m values and each register is unbound or a
+previously read identifier. Identifiers have equality semantics. Nonnegative
+m-by-m matrices define weighted transitions by bound/unbound phase and whether
+the current identifier equals a register. Binding is one-way until a joint reset.
+Phases Z,A,B,D,P denote no bindings, onlyr1, onlyr2, same-name bindings, and
+distinct-name bindings. All latent path weights are summed. Matrix coefficients
+may vary by input. This package currently exposes nonnegative sum-product;
+the earlier reference also tests max-plus and log-sum-exp. Float arithmetic is
+not a bit-exact real-arithmetic claim.
+
+The input API accepts one(identifier,event)at a time. Identifier slots are
+allocated online up to a declared capacity. There is no future-input encoding
+or stream-length-sized product history. Automatic capacity growth is unsupported.
+The caller supplies matrices with17 required names as defined in engine.KEYS.
+Optional reset supplies all5reset matrices, with phase/control dependence only.
+An unknown overwrite/reset matrix name is rejected. Reset cannot depend on the
+current equality class; inflow toZuses pre-step phase sums. A reset path can bind
+on later input events, not again inside the same transition.
+
+Inference invariant
+Pair(a,b)belongs to its most recently read endpoint. Ownerx's row contains
+[P_xy;B_y], its column[P_yx;A_y]. Because y is dormant while that leaf belongs
+to x, the companion evolves by the same uniform off-y transformation as global
+A_y/B_y. Reading y moves the pair and refreshes its companion. First access can
+lift a persistent global one-register snapshot to create a whole new row.
+Removing a leaf clears pair and companion together. The diagonal lives only in
+D, not in the distinct-pair trees.
+
+An outer lazy forest over owners propagates off-match pair/companion transforms.
+At tokenx, remove ownerx, transfer its pairs from more-recent owners, apply the
+off-match transform to the remaining forest, update ownerx with its triangular
+operator, and reinsert it. Child sums are recomputed positively, not corrected
+by subtraction. Joint reset does not create A_y/B_ywithout reading y, preserving
+the dormant-companion invariant. Normalization rescales global phases AND every
+owner's pair/companion vector, so it preserves alignment and exact gradients.
+
+For T tokens,V names and move-to-front distancesrho_t, the proposed unit-cost
+bound is O((T+sumrho_t)*m^3*log(1+V)). It has no better worst-case polynomial
+exponent than a stable explicit-pair lazy tree whenrho=Theta(V). Worst-case
+live forward state is O(V^2*m^2)scalar/operator slots assuming reclamation.
+This excludes the input buffer, exact-arithmetic bit lengths and an AD tape;
+normal BPTT can consume memory proportional to T and to the transfers.
+
+Independent single-register overwrite breaks this invariant. In x,y,z,y,z,
+bindr1=x,r2=y; z snapshotsA_x=0. If the next y resets onlyr2, it createsA_x=1
+without reading x. The last z needs this newA_xbut has a stale companion. The
+parent bundle contains the executable counterexample. This is a failure of the
+naive extension, not an impossibility theorem for every alternative algorithm.
+
+The learning experiment
+The supplied model has one uniform ordered DISTINCT pair per episode and two
+hidden controls. It learns24raw logits for joint outcome/control transitions
+conditioned on neither/r1/r2matching the input identifier. The pair assignment
+and controls are hidden. Candidate names, query IDs and binary observations
+are supplied. A separate teacher-truth file is not read by training. The prior
+and model structure are known; this is not learned binding-policy discovery.
+The learning body starts with a prebound uniform pair: new-binding/reset
+branches and their companion channels are inactive there. It tests the pair
+inference mechanism, not learning the distinctive binding-inflow operation.
+Names are disjoint across all episodes/splits. The GRU receives candidate-name
+headers and16-bit identifier representations, plus past observations only.
+There is no trained fixed-vocabulary ID embedding or current-outcome leakage.
+
+Each exact or IS latent model uses the same initialization/batch schedule,
+parameterization, optimizer and learning rate. The owner model and dense model
+have equal losses/gradients on conformance tests. Dense inference is included
+to distinguish usefulness of exact inference from Python tree overhead.
+
+The RB-IS training baseline samples ONLY the first-role prior, which is fixed
+and independent of learned parameters. It exactly integrates the second role
+and control sequence. Systematic stratification gives an unbiased likelihood
+estimate. Its log is generally biased downward, and the stochastic log-loss
+gradient is not claimed unbiased for exact NLL. There is no resampling, hence
+no omitted resampling-gradient term. At trainingV8,N16 enumerates the uniform
+first-role prior equally and is an exactness control. N4 is approximate.
+This is distinct from the earlier fully adapted online RB particle filter;
+results cannot be presented as defeating every sampling or learned-proposal
+method. The log-transformed-estimator issue is established prior work:
+Burda/Grosse/Salakhutdinov, Importance Weighted Autoencoders,
+https://arxiv.org/abs/1509.00519 ; Maddison et al., Filtering Variational
+Objectives, https://arxiv.org/abs/1705.09279 . No new variational objective is
+claimed here.
+
+Clock budget includes preparation, forward, backward and optimizer setup/update,
+but excludes validation/reporting. All latent fits are scored using the same
+exact held-out likelihood; the GRU uses its native autoregressive likelihood.
+Development likelihood selects checkpoints. Held-out files are not loaded until
+all primary training jobs finish. Additional smaller/regularized GRU controls
+were registered based on development overfitting before held-out evaluation.
+Each configuration has30active seconds; the full GRU-family search has90seconds
+per seed. It therefore has more total search time, not matched total family cost.
+Three training seeds and64episodes per held-out regime are a pilot, not a robust
+benchmark or proof of broad reasoning ability.
+The initial sticky-HMM structure shares qualitative stickiness/emission polarity
+with the teacher; it is structure-informed, even though parameters are not the
+true generating values. WIDE also changes the full-sweep fraction from8/32to
+24/32, so it is not a pure entity-count ablation. Query-generation code has no
+branch depending on hidden roles/control or observed outcomes; random draws are
+interleaved in one generator, with an intended exogenous input policy.
+The GRU comparison is data-starved and structure-mismatched. Pointer/attention
+models and a training-set-size curve are missing. Its loss cannot establish
+general superiority to neural models. Tiny dense/N4 differences require paired
+world uncertainty plus separate training-seed variation, not aggregate ranking.
+
+Provenance and scope
+This package refactors the local December7sources. Ravi is the sole named author
+of new work. Existing academic attribution is preserved. The prior-work audit
+and its review limitations are recorded in docs/prior-work.md. Original local
+implementation, test and review records are preserved in the evidence archive.
+
+Weighted/orbit-finite register automata already establish the model family:
+https://arxiv.org/html/2104.02438 . F-IVM already supports factored updates and
+noncommutative matrix rings: https://arxiv.org/html/2303.08583 . Semiring IVM
+and annotated CROWN already maintain weighted query aggregates:
+https://arxiv.org/html/2606.07795 and https://arxiv.org/html/2607.23881 . DABA
+already handles noninvertible/noncommutative FIFO aggregation:
+https://arxiv.org/html/2009.13768 . None of these ingredients alone is new.
+A bounded search did not establish a same-operation mapping for the combined
+recency-owner/companion/clone evaluator; this is not a priority proof.
+
+The parent bundle's tested OuMv encoding adapts known dynamic-query hardness
+to this stream evaluator. It is a conditional worst-case boundary, not a new
+unconditional or rho-sensitive lower bound. Prior pattern and hypothesis:
+https://arxiv.org/html/1702.06370 sections5.3/5.4;
+https://arxiv.org/pdf/1511.06773 definition2.6/theorem2.7.
+
+No product demand, production scale, top-company interest or hiring result is
+established. Any claim about AI value must be limited to the measured synthetic
+learning experiment; a positive result in this model class does not establish
+a new general-purpose memory architecture.

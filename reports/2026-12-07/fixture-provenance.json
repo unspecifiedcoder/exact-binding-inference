@@ -1,0 +1,213 @@
+{
+  "protocol": {
+    "author": "Ravi",
+    "development_seed": 22001,
+    "held_out_seeds": [
+      22013,
+      22021,
+      22039
+    ],
+    "states": 2,
+    "future_live_cases": [
+      {
+        "names": 256,
+        "tokens": 16384,
+        "rank_cap": 4
+      },
+      {
+        "names": 1024,
+        "tokens": 65536,
+        "rank_cap": 4
+      }
+    ],
+    "future_live_control": "Introduce all V names; locally-biased middle; finish by revisiting EVERY name in oldest-first order. All names remain future-live through the middle.",
+    "reason_for_new_control": "Initial hot-tail fixtures left most names dead after introduction; those alone cannot establish an advantage over a liveness-aware method.",
+    "real_datasets": [
+      "wikipedia",
+      "mooc"
+    ],
+    "real_window_events": 1024,
+    "real_window_starts": [
+      "20%",
+      "50%",
+      "80%"
+    ],
+    "real_state_boundary": "Each window is a fresh weighted-program episode, not warm-started full-dataset inference.",
+    "real_weights": "Same fixed three-kind synthetic nonnegative transition tables on real ID order. These are kernel tests, not learned features or forecasting results.",
+    "methods": [
+      "owner_persistent",
+      "owner_explicit",
+      "flat_lazy"
+    ],
+    "repeats": 3,
+    "per_process_timeout_seconds": 180,
+    "baseline": "Same compiled nonnegative explicit-pair lazy tree; exact prefix totals. Explicit-init owner ablation also included.",
+    "gate": "Final phase totals and prefix fingerprints agree within2e-10 relative; per-step allocation bound enforced by binary. Report every run and failure.",
+    "limitation": "One CPU thread and m2. No learned-model quality, GPU result, dynamic horizon growth or exact-RB training comparison."
+  },
+  "cases": [
+    {
+      "label": "future-live-22013-256-16384",
+      "seed": 22013,
+      "names": 256,
+      "tokens": 16384,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 256,
+        "tokens": 16384,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "future-live-22013-1024-65536",
+      "seed": 22013,
+      "names": 1024,
+      "tokens": 65536,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 1024,
+        "tokens": 65536,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "future-live-22021-256-16384",
+      "seed": 22021,
+      "names": 256,
+      "tokens": 16384,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 256,
+        "tokens": 16384,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "future-live-22021-1024-65536",
+      "seed": 22021,
+      "names": 1024,
+      "tokens": 65536,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 1024,
+        "tokens": 65536,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "future-live-22039-256-16384",
+      "seed": 22039,
+      "names": 256,
+      "tokens": 16384,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 256,
+        "tokens": 16384,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "future-live-22039-1024-65536",
+      "seed": 22039,
+      "names": 1024,
+      "tokens": 65536,
+      "metadata": {
+        "kind": "synthetic_future_live",
+        "names": 1024,
+        "tokens": 65536,
+        "rank_cap": 4
+      }
+    },
+    {
+      "label": "wikipedia-held-window-0",
+      "seed": 22013,
+      "names": 520,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "wikipedia",
+        "start_event": 31494,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/wikipedia.csv",
+        "raw_bytes": 559937473,
+        "raw_sha256": "a6b73e09c0d1e5b9db11e7e7aa416f2e87838a745273e0446a79952cf4cfae09"
+      }
+    },
+    {
+      "label": "wikipedia-held-window-1",
+      "seed": 22021,
+      "names": 477,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "wikipedia",
+        "start_event": 78737,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/wikipedia.csv",
+        "raw_bytes": 559937473,
+        "raw_sha256": "a6b73e09c0d1e5b9db11e7e7aa416f2e87838a745273e0446a79952cf4cfae09"
+      }
+    },
+    {
+      "label": "wikipedia-held-window-2",
+      "seed": 22039,
+      "names": 491,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "wikipedia",
+        "start_event": 125979,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/wikipedia.csv",
+        "raw_bytes": 559937473,
+        "raw_sha256": "a6b73e09c0d1e5b9db11e7e7aa416f2e87838a745273e0446a79952cf4cfae09"
+      }
+    },
+    {
+      "label": "mooc-held-window-0",
+      "seed": 22013,
+      "names": 197,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "mooc",
+        "start_event": 82349,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/mooc.csv",
+        "raw_bytes": 41449822,
+        "raw_sha256": "5e29679063c6e416c2ae741d94a8f2b8e996f21e7cbf278488687fb6cb1df15a"
+      }
+    },
+    {
+      "label": "mooc-held-window-1",
+      "seed": 22021,
+      "names": 190,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "mooc",
+        "start_event": 205874,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/mooc.csv",
+        "raw_bytes": 41449822,
+        "raw_sha256": "5e29679063c6e416c2ae741d94a8f2b8e996f21e7cbf278488687fb6cb1df15a"
+      }
+    },
+    {
+      "label": "mooc-held-window-2",
+      "seed": 22039,
+      "names": 200,
+      "tokens": 2048,
+      "metadata": {
+        "kind": "real_stream_kernel",
+        "dataset": "mooc",
+        "start_event": 329399,
+        "window_events": 1024,
+        "source_url": "https://snap.stanford.edu/jodie/mooc.csv",
+        "raw_bytes": 41449822,
+        "raw_sha256": "5e29679063c6e416c2ae741d94a8f2b8e996f21e7cbf278488687fb6cb1df15a"
+      }
+    }
+  ],
+  "scope": "Original fixture construction provenance. Raw public identifiers and fixtures are not distributed."
+}

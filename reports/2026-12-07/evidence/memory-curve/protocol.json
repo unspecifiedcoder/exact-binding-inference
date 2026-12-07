@@ -1,0 +1,17 @@
+{
+  "author": "Ravi",
+  "names": 8,
+  "lengths": [
+    1024,
+    16384,
+    262144
+  ],
+  "methods": [
+    "stream_owner",
+    "time_owner"
+  ],
+  "runs_per_cell": 1,
+  "input": "Generate only current token and one of3fixed positive noncommutative program tables inside C++; no sequence/fixture buffer. Cyclic all8names.",
+  "gate": "All final phase totals and weighted prefix fingerprints agree across methods. Report whole-process VmHWM and live inner nodes.",
+  "limitation": "Inference storage at fixedV only, synthetic unnormalized count program; not AD tape, exact-arithmetic bits, varyingV, or a speed benchmark. One run per cell."
+}

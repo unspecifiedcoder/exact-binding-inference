@@ -1,0 +1,53 @@
+{
+  "method": "rb_stratified_4",
+  "seed": 23213,
+  "status": "completed",
+  "failure": null,
+  "optimizer_steps": 7423,
+  "active_training_seconds": 30.000186243000215,
+  "wall_seconds": 30.042611082999997,
+  "budget_overshoot_seconds": 0.0001862430002148585,
+  "best_step": 2255,
+  "best_development_NLL": 0.5101064091164109,
+  "parameter_count": 24,
+  "trace": [
+    {
+      "steps": 0,
+      "active_seconds": 1.4345660099999975,
+      "development_NLL": 0.584000808939987
+    },
+    {
+      "steps": 1,
+      "active_seconds": 1.4394258660000077,
+      "development_NLL": 0.5790991332172442
+    },
+    {
+      "steps": 153,
+      "active_seconds": 2.0021091509999565,
+      "development_NLL": 0.5153718250243885
+    },
+    {
+      "steps": 923,
+      "active_seconds": 5.000179156999977,
+      "development_NLL": 0.5144522758157617
+    },
+    {
+      "steps": 2255,
+      "active_seconds": 10.000211079000081,
+      "development_NLL": 0.5101064091164109
+    },
+    {
+      "steps": 3549,
+      "active_seconds": 15.000476509000123,
+      "development_NLL": 0.5137259670257905
+    },
+    {
+      "steps": 7423,
+      "active_seconds": 30.000186243000215,
+      "development_NLL": 0.5117275241394341
+    }
+  ],
+  "checkpoint": "<local-runtime>/exact-bindings-learning-dec7/checkpoints/23213-rb_stratified_4.pt",
+  "learning_rate": 0.03,
+  "batch_size": 8
+}

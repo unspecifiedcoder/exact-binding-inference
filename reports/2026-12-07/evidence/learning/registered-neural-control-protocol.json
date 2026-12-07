@@ -1,0 +1,39 @@
+{
+  "author": "Ravi",
+  "date": "2026-12-07",
+  "registration_reason": "Primary GRU32 development checkpoints show rapid overfitting on96 synthetic training episodes. Before any held-out evaluation, add smaller/slower and regularized controls. Retain all primary results.",
+  "training_seeds": [
+    23213,
+    23221,
+    23239
+  ],
+  "configurations": [
+    {
+      "name": "gru8",
+      "hidden": 8,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0
+    },
+    {
+      "name": "gru32_regularized",
+      "hidden": 32,
+      "learning_rate": 0.001,
+      "weight_decay": 0.01
+    }
+  ],
+  "active_training_seconds_per_configuration_seed": 30,
+  "checkpoint_seconds": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    5,
+    10,
+    15,
+    30
+  ],
+  "batch_size": 8,
+  "selection": "Report all configurations and an additional GRU-family choice selected by development NLL per seed, including primary GRU32. Never select on held-out scores.",
+  "budget_limit": "The GRU family receives90 active seconds per seed across3 configurations; each latent estimator receives30. This intentionally favors a stronger neural comparison and is not a matched-total-search-budget claim."
+}

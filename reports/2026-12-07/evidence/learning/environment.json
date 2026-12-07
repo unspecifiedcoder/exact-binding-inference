@@ -1,0 +1,9 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "torch": "2.7.0+cpu",
+  "cpu_threads": 1,
+  "peak_process_RSS_KiB": 393956,
+  "locality": "WSL CPU only",
+  "source_protocol_sha256": "e7e7567ca7c4f5d1771f8257653c4ecdfd0bdc185126c2739e79c125a3dbb3a9"
+}

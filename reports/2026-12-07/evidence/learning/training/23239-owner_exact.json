@@ -1,0 +1,63 @@
+{
+  "method": "owner_exact",
+  "seed": 23239,
+  "status": "completed",
+  "failure": null,
+  "optimizer_steps": 55,
+  "active_training_seconds": 30.004044451999846,
+  "wall_seconds": 30.120636218000016,
+  "budget_overshoot_seconds": 0.004044451999845933,
+  "best_step": 55,
+  "best_development_NLL": 0.5388170517812613,
+  "parameter_count": 24,
+  "trace": [
+    {
+      "steps": 0,
+      "active_seconds": 0.006620826000016677,
+      "development_NLL": 0.5954964865609506
+    },
+    {
+      "steps": 1,
+      "active_seconds": 0.40393489399997407,
+      "development_NLL": 0.5897011632522885
+    },
+    {
+      "steps": 2,
+      "active_seconds": 0.8967566970000007,
+      "development_NLL": 0.5848174513858646
+    },
+    {
+      "steps": 3,
+      "active_seconds": 1.435316924999995,
+      "development_NLL": 0.5805596834896402
+    },
+    {
+      "steps": 5,
+      "active_seconds": 2.4302652619999776,
+      "development_NLL": 0.5730613508459873
+    },
+    {
+      "steps": 10,
+      "active_seconds": 5.1468455349999545,
+      "development_NLL": 0.5597322876360781
+    },
+    {
+      "steps": 19,
+      "active_seconds": 10.025793575999955,
+      "development_NLL": 0.5523098852746485
+    },
+    {
+      "steps": 29,
+      "active_seconds": 15.550907842000015,
+      "development_NLL": 0.5513203159007986
+    },
+    {
+      "steps": 55,
+      "active_seconds": 30.004044451999846,
+      "development_NLL": 0.5388170517812613
+    }
+  ],
+  "checkpoint": "<local-runtime>/exact-bindings-learning-dec7/checkpoints/23239-owner_exact.pt",
+  "learning_rate": 0.03,
+  "batch_size": 8
+}

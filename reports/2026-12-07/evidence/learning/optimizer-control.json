@@ -1,0 +1,563 @@
+{
+  "matched_update_steps": 100,
+  "maximum_gradient_discrepancy": 1.8388068845354155e-16,
+  "trace": [
+    {
+      "step": 1,
+      "gradient_max_error": 7.632783294297951e-17,
+      "parameter_max_error": 2.7755575615628914e-17
+    },
+    {
+      "step": 2,
+      "gradient_max_error": 7.632783294297951e-17,
+      "parameter_max_error": 5.551115123125783e-17
+    },
+    {
+      "step": 3,
+      "gradient_max_error": 2.0816681711721685e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 4,
+      "gradient_max_error": 8.326672684688674e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 5,
+      "gradient_max_error": 2.0816681711721685e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 6,
+      "gradient_max_error": 3.469446951953614e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 7,
+      "gradient_max_error": 3.469446951953614e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 8,
+      "gradient_max_error": 4.163336342344337e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 9,
+      "gradient_max_error": 4.163336342344337e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 10,
+      "gradient_max_error": 4.2500725161431774e-17,
+      "parameter_max_error": 4.440892098500626e-16
+    },
+    {
+      "step": 11,
+      "gradient_max_error": 8.326672684688674e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 12,
+      "gradient_max_error": 4.163336342344337e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 13,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 14,
+      "gradient_max_error": 1.1275702593849246e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 15,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 16,
+      "gradient_max_error": 1.6479873021779667e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 17,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 18,
+      "gradient_max_error": 9.020562075079397e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 19,
+      "gradient_max_error": 2.0816681711721685e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 20,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 21,
+      "gradient_max_error": 1.22514845490862e-17,
+      "parameter_max_error": 8.881784197001252e-16
+    },
+    {
+      "step": 22,
+      "gradient_max_error": 1.5612511283791264e-17,
+      "parameter_max_error": 1.3322676295501878e-15
+    },
+    {
+      "step": 23,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 1.3322676295501878e-15
+    },
+    {
+      "step": 24,
+      "gradient_max_error": 4.597017211338539e-17,
+      "parameter_max_error": 1.3322676295501878e-15
+    },
+    {
+      "step": 25,
+      "gradient_max_error": 5.204170427930421e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 26,
+      "gradient_max_error": 1.474514954580286e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 27,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 28,
+      "gradient_max_error": 2.42861286636753e-17,
+      "parameter_max_error": 1.9984014443252818e-15
+    },
+    {
+      "step": 29,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 1.9984014443252818e-15
+    },
+    {
+      "step": 30,
+      "gradient_max_error": 2.2768245622195593e-17,
+      "parameter_max_error": 2.220446049250313e-15
+    },
+    {
+      "step": 31,
+      "gradient_max_error": 8.673617379884035e-18,
+      "parameter_max_error": 2.220446049250313e-15
+    },
+    {
+      "step": 32,
+      "gradient_max_error": 4.7271214720367993e-17,
+      "parameter_max_error": 2.4424906541753444e-15
+    },
+    {
+      "step": 33,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 2.4424906541753444e-15
+    },
+    {
+      "step": 34,
+      "gradient_max_error": 4.694595406862234e-17,
+      "parameter_max_error": 2.4424906541753444e-15
+    },
+    {
+      "step": 35,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 36,
+      "gradient_max_error": 9.540979117872439e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 37,
+      "gradient_max_error": 9.540979117872439e-18,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 38,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 39,
+      "gradient_max_error": 1.5612511283791264e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 40,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 41,
+      "gradient_max_error": 9.367506770274758e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 42,
+      "gradient_max_error": 9.020562075079397e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 43,
+      "gradient_max_error": 4.597017211338539e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 44,
+      "gradient_max_error": 9.367506770274758e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 45,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 46,
+      "gradient_max_error": 9.280770596475918e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 47,
+      "gradient_max_error": 8.673617379884035e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 48,
+      "gradient_max_error": 2.2551405187698492e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 49,
+      "gradient_max_error": 4.163336342344337e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 50,
+      "gradient_max_error": 4.683753385137379e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 51,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 52,
+      "gradient_max_error": 9.367506770274758e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 53,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 54,
+      "gradient_max_error": 9.280770596475918e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 55,
+      "gradient_max_error": 4.5536491244391186e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 56,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 57,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 58,
+      "gradient_max_error": 1.3704315460216776e-16,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 59,
+      "gradient_max_error": 9.020562075079397e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 60,
+      "gradient_max_error": 4.597017211338539e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 61,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 62,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 63,
+      "gradient_max_error": 4.336808689942018e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 64,
+      "gradient_max_error": 4.5102810375396984e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 65,
+      "gradient_max_error": 9.107298248878237e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 66,
+      "gradient_max_error": 8.326672684688674e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 67,
+      "gradient_max_error": 2.7755575615628914e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 68,
+      "gradient_max_error": 9.194034422677078e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 69,
+      "gradient_max_error": 8.673617379884035e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 70,
+      "gradient_max_error": 1.8388068845354155e-16,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 71,
+      "gradient_max_error": 9.194034422677078e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 72,
+      "gradient_max_error": 4.705437428587089e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 73,
+      "gradient_max_error": 2.3418766925686896e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 74,
+      "gradient_max_error": 1.2942663434045709e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 75,
+      "gradient_max_error": 3.469446951953614e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 76,
+      "gradient_max_error": 9.367506770274758e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 77,
+      "gradient_max_error": 4.7704895589362195e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 78,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 79,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 80,
+      "gradient_max_error": 3.642919299551295e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 81,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.6645352591003757e-15
+    },
+    {
+      "step": 82,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.55351295663786e-15
+    },
+    {
+      "step": 83,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.55351295663786e-15
+    },
+    {
+      "step": 84,
+      "gradient_max_error": 2.688821387764051e-17,
+      "parameter_max_error": 2.4424906541753444e-15
+    },
+    {
+      "step": 85,
+      "gradient_max_error": 1.3877787807814457e-17,
+      "parameter_max_error": 2.4424906541753444e-15
+    },
+    {
+      "step": 86,
+      "gradient_max_error": 1.7780915628762273e-17,
+      "parameter_max_error": 2.3869795029440866e-15
+    },
+    {
+      "step": 87,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 2.3314683517128287e-15
+    },
+    {
+      "step": 88,
+      "gradient_max_error": 4.9439619065339e-17,
+      "parameter_max_error": 2.220446049250313e-15
+    },
+    {
+      "step": 89,
+      "gradient_max_error": 1.3118846287074604e-17,
+      "parameter_max_error": 2.1649348980190553e-15
+    },
+    {
+      "step": 90,
+      "gradient_max_error": 9.8879238130678e-17,
+      "parameter_max_error": 2.1094237467877974e-15
+    },
+    {
+      "step": 91,
+      "gradient_max_error": 1.0061396160665481e-16,
+      "parameter_max_error": 1.9984014443252818e-15
+    },
+    {
+      "step": 92,
+      "gradient_max_error": 9.877081791342945e-17,
+      "parameter_max_error": 1.942890293094024e-15
+    },
+    {
+      "step": 93,
+      "gradient_max_error": 4.85722573273506e-17,
+      "parameter_max_error": 1.887379141862766e-15
+    },
+    {
+      "step": 94,
+      "gradient_max_error": 2.3852447794681098e-17,
+      "parameter_max_error": 1.8041124150158794e-15
+    },
+    {
+      "step": 95,
+      "gradient_max_error": 2.7755575615628914e-17,
+      "parameter_max_error": 1.7486012637846216e-15
+    },
+    {
+      "step": 96,
+      "gradient_max_error": 9.974659986866641e-17,
+      "parameter_max_error": 1.6930901125533637e-15
+    },
+    {
+      "step": 97,
+      "gradient_max_error": 2.42861286636753e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 98,
+      "gradient_max_error": 9.80118763926896e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 99,
+      "gradient_max_error": 1.3877787807814457e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    },
+    {
+      "step": 100,
+      "gradient_max_error": 9.75781955236954e-17,
+      "parameter_max_error": 1.7763568394002505e-15
+    }
+  ],
+  "fitted_gradient_diagnostics": [
+    {
+      "seed": 23213,
+      "particles": 4,
+      "draws": 40,
+      "exact_NLL": 0.498308269116015,
+      "mean_sampled_NLL": 0.5424911393792292,
+      "mean_squared_gradient_variation": 5.425194766586867e-06,
+      "mean_gradient_L2_error": 0.020627315971063924
+    },
+    {
+      "seed": 23213,
+      "particles": 16,
+      "draws": 40,
+      "exact_NLL": 0.498308269116015,
+      "mean_sampled_NLL": 0.4983082691160149,
+      "mean_squared_gradient_variation": 1.5982676669633649e-37,
+      "mean_gradient_L2_error": 4.042919898850369e-17
+    },
+    {
+      "seed": 23221,
+      "particles": 4,
+      "draws": 40,
+      "exact_NLL": 0.5320391176078427,
+      "mean_sampled_NLL": 0.564125895234687,
+      "mean_squared_gradient_variation": 6.40733566679344e-06,
+      "mean_gradient_L2_error": 0.016875888530745477
+    },
+    {
+      "seed": 23221,
+      "particles": 16,
+      "draws": 40,
+      "exact_NLL": 0.5320391176078427,
+      "mean_sampled_NLL": 0.5320391176078427,
+      "mean_squared_gradient_variation": 3.6345631664664674e-37,
+      "mean_gradient_L2_error": 7.540658681363954e-17
+    },
+    {
+      "seed": 23239,
+      "particles": 4,
+      "draws": 40,
+      "exact_NLL": 0.5334738513125226,
+      "mean_sampled_NLL": 0.5645780703620009,
+      "mean_squared_gradient_variation": 7.9097952047024e-06,
+      "mean_gradient_L2_error": 0.01881139732726828
+    },
+    {
+      "seed": 23239,
+      "particles": 16,
+      "draws": 40,
+      "exact_NLL": 0.5334738513125226,
+      "mean_sampled_NLL": 0.5334738513125226,
+      "mean_squared_gradient_variation": 3.0272831446247612e-37,
+      "mean_gradient_L2_error": 3.283035130421151e-17
+    }
+  ],
+  "interpretation": "N16 enumerates the V8 first-role prior exactly. Clock-limited fitted-model differences can arise from update counts/checkpoint selection, not a different mathematical inference objective. N4 log-loss is a different stochastic objective."
+}

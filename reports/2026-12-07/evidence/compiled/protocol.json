@@ -1,0 +1,37 @@
+{
+  "author": "Ravi",
+  "seeds": [
+    21901,
+    21913,
+    21921,
+    21939
+  ],
+  "worlds_per_seed": 4,
+  "trace_methods": [
+    "stream_owner",
+    "stream_explicit",
+    "time_owner",
+    "flat_lazy"
+  ],
+  "timing_methods": [
+    "stream_owner",
+    "time_owner",
+    "flat_lazy"
+  ],
+  "repeats": 3,
+  "timeout_seconds": 180,
+  "cases": [
+    "future-live-22013-256-16384",
+    "future-live-22013-1024-65536",
+    "time-21913-128-2048-128",
+    "wikipedia-held-window-0",
+    "wikipedia-held-window-1",
+    "wikipedia-held-window-2",
+    "mooc-held-window-0",
+    "mooc-held-window-1",
+    "mooc-held-window-2"
+  ],
+  "scope": "Fixed previously used cases, including high-rank loss control and all6short public windows. Synthetic weights, real identifier order only. No trained-model throughput or joint-reset encoding.",
+  "timing": "Single C++20 binary, one thread, allocation/forward/every-prefix readout/destruction included. Parsing excluded equally; RSS includes input fixtures.",
+  "correctness": "Compare EVERY prefix to independent configuration DP, including rare2^-60 case. No aggregate-fingerprint-only correctness gate."
+}

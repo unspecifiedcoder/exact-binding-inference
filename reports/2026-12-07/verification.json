@@ -1,0 +1,26 @@
+{
+  "unit_tests": {
+    "count": 13,
+    "result": "passed",
+    "reported_seconds": 0.295,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "compiled_all_prefix_checks": 64,
+  "unique_compiled_oracle_fixtures": 16,
+  "compiled_timing_runs": 81,
+  "memory_curve_runs": 6,
+  "all21checkpoints_predate_held_evaluation": true,
+  "training_source_hashes_match_registration": true,
+  "current_and_measured_compiled_core_match": true,
+  "generated_data_hashes_verified": true,
+  "raw_identifiers_disjoint_across_all_episodes": true,
+  "unique_identifiers": 3520,
+  "selected_checkpoint_replay": {
+    "method": "rb_stratified_16",
+    "seed": 23213,
+    "updates": 1972,
+    "max_weight_difference": 0.0
+  },
+  "matched_update_gradient_discrepancy": 1.8388068845354155e-16,
+  "python_sources_parsed": 17
+}

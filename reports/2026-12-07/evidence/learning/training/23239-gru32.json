@@ -1,0 +1,63 @@
+{
+  "method": "gru32",
+  "seed": 23239,
+  "status": "completed",
+  "failure": null,
+  "optimizer_steps": 7664,
+  "active_training_seconds": 30.002908825998418,
+  "wall_seconds": 30.037369373000047,
+  "budget_overshoot_seconds": 0.0029088259984177967,
+  "best_step": 127,
+  "best_development_NLL": 0.5818937162072745,
+  "parameter_count": 5154,
+  "trace": [
+    {
+      "steps": 0,
+      "active_seconds": 0.007919673000003513,
+      "development_NLL": 0.69397819628851
+    },
+    {
+      "steps": 61,
+      "active_seconds": 0.2518780340002422,
+      "development_NLL": 0.5974535131173151
+    },
+    {
+      "steps": 127,
+      "active_seconds": 0.502425412000207,
+      "development_NLL": 0.5818937162072745
+    },
+    {
+      "steps": 251,
+      "active_seconds": 1.003647151000564,
+      "development_NLL": 0.6567187200466615
+    },
+    {
+      "steps": 499,
+      "active_seconds": 2.000712972000372,
+      "development_NLL": 1.609548517414803
+    },
+    {
+      "steps": 1261,
+      "active_seconds": 5.003029373001141,
+      "development_NLL": 4.196888631670511
+    },
+    {
+      "steps": 2574,
+      "active_seconds": 10.003612458000589,
+      "development_NLL": 4.076653317744483
+    },
+    {
+      "steps": 3825,
+      "active_seconds": 15.00053021699847,
+      "development_NLL": 5.91999237170987
+    },
+    {
+      "steps": 7664,
+      "active_seconds": 30.002908825998418,
+      "development_NLL": 8.365407814602232
+    }
+  ],
+  "checkpoint": "<local-runtime>/exact-bindings-learning-dec7/checkpoints/23239-gru32.pt",
+  "learning_rate": 0.003,
+  "batch_size": 8
+}

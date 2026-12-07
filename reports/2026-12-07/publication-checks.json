@@ -1,0 +1,520 @@
+{
+  "checks": [
+    {
+      "seed": 23701,
+      "world": 0,
+      "method": "stream_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "b26439cf049981d02702b440507053ccc8a529f6ba6d960c08a1d34b00982351"
+    },
+    {
+      "seed": 23701,
+      "world": 0,
+      "method": "stream_explicit",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "b26439cf049981d02702b440507053ccc8a529f6ba6d960c08a1d34b00982351"
+    },
+    {
+      "seed": 23701,
+      "world": 0,
+      "method": "time_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "b26439cf049981d02702b440507053ccc8a529f6ba6d960c08a1d34b00982351"
+    },
+    {
+      "seed": 23701,
+      "world": 0,
+      "method": "flat_lazy",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "b26439cf049981d02702b440507053ccc8a529f6ba6d960c08a1d34b00982351"
+    },
+    {
+      "seed": 23701,
+      "world": 1,
+      "method": "stream_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "fe9752630525c8bdbebf4fdf4a820839368fd6e00fbe1ed347f0d93eb6be1464"
+    },
+    {
+      "seed": 23701,
+      "world": 1,
+      "method": "stream_explicit",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "fe9752630525c8bdbebf4fdf4a820839368fd6e00fbe1ed347f0d93eb6be1464"
+    },
+    {
+      "seed": 23701,
+      "world": 1,
+      "method": "time_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "fe9752630525c8bdbebf4fdf4a820839368fd6e00fbe1ed347f0d93eb6be1464"
+    },
+    {
+      "seed": 23701,
+      "world": 1,
+      "method": "flat_lazy",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "fe9752630525c8bdbebf4fdf4a820839368fd6e00fbe1ed347f0d93eb6be1464"
+    },
+    {
+      "seed": 23701,
+      "world": 2,
+      "method": "stream_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "af0f7dd95fbacd6fbf13bea7cf7a517db1bd7b9c82aa0b7ef92d8df97ecaed63"
+    },
+    {
+      "seed": 23701,
+      "world": 2,
+      "method": "stream_explicit",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "af0f7dd95fbacd6fbf13bea7cf7a517db1bd7b9c82aa0b7ef92d8df97ecaed63"
+    },
+    {
+      "seed": 23701,
+      "world": 2,
+      "method": "time_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "af0f7dd95fbacd6fbf13bea7cf7a517db1bd7b9c82aa0b7ef92d8df97ecaed63"
+    },
+    {
+      "seed": 23701,
+      "world": 2,
+      "method": "flat_lazy",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "af0f7dd95fbacd6fbf13bea7cf7a517db1bd7b9c82aa0b7ef92d8df97ecaed63"
+    },
+    {
+      "seed": 23701,
+      "world": 3,
+      "method": "stream_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23701,
+      "world": 3,
+      "method": "stream_explicit",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23701,
+      "world": 3,
+      "method": "time_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23701,
+      "world": 3,
+      "method": "flat_lazy",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23713,
+      "world": 0,
+      "method": "stream_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "13164c8695e3e2f52f21332b2014257a5bb75bd5c0fd791ad835eca1d00441c7"
+    },
+    {
+      "seed": 23713,
+      "world": 0,
+      "method": "stream_explicit",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "13164c8695e3e2f52f21332b2014257a5bb75bd5c0fd791ad835eca1d00441c7"
+    },
+    {
+      "seed": 23713,
+      "world": 0,
+      "method": "time_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "13164c8695e3e2f52f21332b2014257a5bb75bd5c0fd791ad835eca1d00441c7"
+    },
+    {
+      "seed": 23713,
+      "world": 0,
+      "method": "flat_lazy",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "13164c8695e3e2f52f21332b2014257a5bb75bd5c0fd791ad835eca1d00441c7"
+    },
+    {
+      "seed": 23713,
+      "world": 1,
+      "method": "stream_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "bc47ea0ba194a4f63d22c21f57199ef40db55a37dea508a14239bb0c1b0380b3"
+    },
+    {
+      "seed": 23713,
+      "world": 1,
+      "method": "stream_explicit",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "bc47ea0ba194a4f63d22c21f57199ef40db55a37dea508a14239bb0c1b0380b3"
+    },
+    {
+      "seed": 23713,
+      "world": 1,
+      "method": "time_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "bc47ea0ba194a4f63d22c21f57199ef40db55a37dea508a14239bb0c1b0380b3"
+    },
+    {
+      "seed": 23713,
+      "world": 1,
+      "method": "flat_lazy",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "bc47ea0ba194a4f63d22c21f57199ef40db55a37dea508a14239bb0c1b0380b3"
+    },
+    {
+      "seed": 23713,
+      "world": 2,
+      "method": "stream_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "de0cbc5654ebb3f9daf5c7ef913b94fb091262b500e7862e4962267414576364"
+    },
+    {
+      "seed": 23713,
+      "world": 2,
+      "method": "stream_explicit",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "de0cbc5654ebb3f9daf5c7ef913b94fb091262b500e7862e4962267414576364"
+    },
+    {
+      "seed": 23713,
+      "world": 2,
+      "method": "time_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "de0cbc5654ebb3f9daf5c7ef913b94fb091262b500e7862e4962267414576364"
+    },
+    {
+      "seed": 23713,
+      "world": 2,
+      "method": "flat_lazy",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "de0cbc5654ebb3f9daf5c7ef913b94fb091262b500e7862e4962267414576364"
+    },
+    {
+      "seed": 23713,
+      "world": 3,
+      "method": "stream_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23713,
+      "world": 3,
+      "method": "stream_explicit",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23713,
+      "world": 3,
+      "method": "time_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23713,
+      "world": 3,
+      "method": "flat_lazy",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23721,
+      "world": 0,
+      "method": "stream_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "26897182733e71b5d14163ce9742cf627f500c1aa23ba0f5c0f7dab8972be3c6"
+    },
+    {
+      "seed": 23721,
+      "world": 0,
+      "method": "stream_explicit",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "26897182733e71b5d14163ce9742cf627f500c1aa23ba0f5c0f7dab8972be3c6"
+    },
+    {
+      "seed": 23721,
+      "world": 0,
+      "method": "time_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "26897182733e71b5d14163ce9742cf627f500c1aa23ba0f5c0f7dab8972be3c6"
+    },
+    {
+      "seed": 23721,
+      "world": 0,
+      "method": "flat_lazy",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "26897182733e71b5d14163ce9742cf627f500c1aa23ba0f5c0f7dab8972be3c6"
+    },
+    {
+      "seed": 23721,
+      "world": 1,
+      "method": "stream_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "7f162e0bf8c907bdbb01395d651cff0065def941e30a2d8d582017d926288376"
+    },
+    {
+      "seed": 23721,
+      "world": 1,
+      "method": "stream_explicit",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "7f162e0bf8c907bdbb01395d651cff0065def941e30a2d8d582017d926288376"
+    },
+    {
+      "seed": 23721,
+      "world": 1,
+      "method": "time_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "7f162e0bf8c907bdbb01395d651cff0065def941e30a2d8d582017d926288376"
+    },
+    {
+      "seed": 23721,
+      "world": 1,
+      "method": "flat_lazy",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "7f162e0bf8c907bdbb01395d651cff0065def941e30a2d8d582017d926288376"
+    },
+    {
+      "seed": 23721,
+      "world": 2,
+      "method": "stream_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "918fcb4c08d8bf8b36487bdb05c650d5d11e0cb4170e419565043b2c5e667d07"
+    },
+    {
+      "seed": 23721,
+      "world": 2,
+      "method": "stream_explicit",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "918fcb4c08d8bf8b36487bdb05c650d5d11e0cb4170e419565043b2c5e667d07"
+    },
+    {
+      "seed": 23721,
+      "world": 2,
+      "method": "time_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "918fcb4c08d8bf8b36487bdb05c650d5d11e0cb4170e419565043b2c5e667d07"
+    },
+    {
+      "seed": 23721,
+      "world": 2,
+      "method": "flat_lazy",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "918fcb4c08d8bf8b36487bdb05c650d5d11e0cb4170e419565043b2c5e667d07"
+    },
+    {
+      "seed": 23721,
+      "world": 3,
+      "method": "stream_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23721,
+      "world": 3,
+      "method": "stream_explicit",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23721,
+      "world": 3,
+      "method": "time_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23721,
+      "world": 3,
+      "method": "flat_lazy",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23739,
+      "world": 0,
+      "method": "stream_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "8bc643b6bfde021c6f40ba2331e734f4722be2499bb67a3c9b3746597ebc18f3"
+    },
+    {
+      "seed": 23739,
+      "world": 0,
+      "method": "stream_explicit",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "8bc643b6bfde021c6f40ba2331e734f4722be2499bb67a3c9b3746597ebc18f3"
+    },
+    {
+      "seed": 23739,
+      "world": 0,
+      "method": "time_owner",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "8bc643b6bfde021c6f40ba2331e734f4722be2499bb67a3c9b3746597ebc18f3"
+    },
+    {
+      "seed": 23739,
+      "world": 0,
+      "method": "flat_lazy",
+      "prefixes": 48,
+      "all_prefixes_match": true,
+      "fixture_sha256": "8bc643b6bfde021c6f40ba2331e734f4722be2499bb67a3c9b3746597ebc18f3"
+    },
+    {
+      "seed": 23739,
+      "world": 1,
+      "method": "stream_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "edfd2629f8aafaa5d666d909d0a735f2bbc0cf45bc7f13fe28e11ad7aec90ce6"
+    },
+    {
+      "seed": 23739,
+      "world": 1,
+      "method": "stream_explicit",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "edfd2629f8aafaa5d666d909d0a735f2bbc0cf45bc7f13fe28e11ad7aec90ce6"
+    },
+    {
+      "seed": 23739,
+      "world": 1,
+      "method": "time_owner",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "edfd2629f8aafaa5d666d909d0a735f2bbc0cf45bc7f13fe28e11ad7aec90ce6"
+    },
+    {
+      "seed": 23739,
+      "world": 1,
+      "method": "flat_lazy",
+      "prefixes": 46,
+      "all_prefixes_match": true,
+      "fixture_sha256": "edfd2629f8aafaa5d666d909d0a735f2bbc0cf45bc7f13fe28e11ad7aec90ce6"
+    },
+    {
+      "seed": 23739,
+      "world": 2,
+      "method": "stream_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "9c3bfd16c1a16509d600bbeaa859ea92f7fed91473689dd0338aa17ac356093f"
+    },
+    {
+      "seed": 23739,
+      "world": 2,
+      "method": "stream_explicit",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "9c3bfd16c1a16509d600bbeaa859ea92f7fed91473689dd0338aa17ac356093f"
+    },
+    {
+      "seed": 23739,
+      "world": 2,
+      "method": "time_owner",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "9c3bfd16c1a16509d600bbeaa859ea92f7fed91473689dd0338aa17ac356093f"
+    },
+    {
+      "seed": 23739,
+      "world": 2,
+      "method": "flat_lazy",
+      "prefixes": 24,
+      "all_prefixes_match": true,
+      "fixture_sha256": "9c3bfd16c1a16509d600bbeaa859ea92f7fed91473689dd0338aa17ac356093f"
+    },
+    {
+      "seed": 23739,
+      "world": 3,
+      "method": "stream_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23739,
+      "world": 3,
+      "method": "stream_explicit",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23739,
+      "world": 3,
+      "method": "time_owner",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    },
+    {
+      "seed": 23739,
+      "world": 3,
+      "method": "flat_lazy",
+      "prefixes": 4,
+      "all_prefixes_match": true,
+      "fixture_sha256": "96494ae679d0fe37056219bdaecaa6a146f0872318b6d02e3de19255cc2eba20"
+    }
+  ],
+  "comparisons": 64,
+  "unique_fixtures": 16,
+  "binary_sha256": "9a03572dbed025ee129860ccffc4e8f7b43cb785b48fca7b18f1982daf69e5c4",
+  "scope": "Generated publication conformance checks; not original timing fixtures"
+}

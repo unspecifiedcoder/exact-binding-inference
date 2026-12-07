@@ -1,0 +1,79 @@
+{
+  "dataset_manifest": {
+    "train": {
+      "seed": 23101,
+      "worlds": 96,
+      "names": 8,
+      "length": 32,
+      "sha256": "f8ca17c89fc0b2086b3c3d8d67a9a0eba2086817b405e623e5782389bcf070db",
+      "bytes": 21555
+    },
+    "development": {
+      "seed": 23103,
+      "worlds": 24,
+      "names": 8,
+      "length": 32,
+      "sha256": "e82fea25fdac8fff549e99a078a909c059516d7bdd8a197d6850f0e015bec14e",
+      "bytes": 5525
+    },
+    "held_same": {
+      "seed": 23113,
+      "worlds": 64,
+      "names": 8,
+      "length": 32,
+      "sha256": "ca786e472193599c2056f088ce8d2ead79df4c4c37b63545a746208529f9b08a",
+      "bytes": 14642
+    },
+    "held_long": {
+      "seed": 23121,
+      "worlds": 64,
+      "names": 8,
+      "length": 96,
+      "sha256": "4e67b84e33b88c71be579a765d19466c7730808f1f0cd2571a256ff3c7098d78",
+      "bytes": 31012
+    },
+    "held_wide": {
+      "seed": 23139,
+      "worlds": 64,
+      "names": 24,
+      "length": 96,
+      "sha256": "cc351d16ffc16b7b92796a65672a874935bfbaa012bf7db6cc80b7289a6a8e02",
+      "bytes": 40496
+    }
+  },
+  "methods": [
+    {
+      "method": "owner_exact",
+      "median_forward_backward_seconds": 0.4853705349999995,
+      "initial_development_NLL": 0.5872730659891636,
+      "parameters": 24
+    },
+    {
+      "method": "dense_exact",
+      "median_forward_backward_seconds": 0.004462993000000637,
+      "initial_development_NLL": 0.5872730659891636,
+      "parameters": 24
+    },
+    {
+      "method": "rb_stratified_4",
+      "median_forward_backward_seconds": 0.003455336000000031,
+      "initial_development_NLL": 0.5872730659891636,
+      "parameters": 24
+    },
+    {
+      "method": "rb_stratified_16",
+      "median_forward_backward_seconds": 0.004886771000000678,
+      "initial_development_NLL": 0.5872730659891636,
+      "parameters": 24
+    },
+    {
+      "method": "gru32",
+      "median_forward_backward_seconds": 0.0030581470000008437,
+      "initial_development_NLL": 0.714238869995078,
+      "parameters": 5154
+    }
+  ],
+  "teacher_development_NLL": 0.4921060890469257,
+  "bigram_development_NLL": 0.5671722090235126,
+  "scope": "Development only; no held-out episodes loaded"
+}

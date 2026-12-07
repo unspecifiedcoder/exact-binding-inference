@@ -1,0 +1,19 @@
+{
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": [
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-DSTATE_DIM=2"
+  ],
+  "timing_source": "cpp/stream-benchmark-v1.cpp",
+  "timing_source_sha256": "fc5a2b684507c7eb580d5f270b74691631fca7c368c5f00ad34d43e3cc98d380",
+  "reference_source_sha256": "8e8e275aadefb63fdc3b7ab29647883d4368f97267f905dc8129bca40fd28c43",
+  "timing_binary_sha256": "9a03572dbed025ee129860ccffc4e8f7b43cb785b48fca7b18f1982daf69e5c4",
+  "state_curve_source": "cpp/state_curve.cpp",
+  "state_curve_binary_sha256": "bfd600e21392a47690525f0791b16a5fa5f00bddfd7812cf84af84019d9c356e"
+}
